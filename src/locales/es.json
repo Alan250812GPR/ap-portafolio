@@ -13,59 +13,102 @@
   },
   "home": {
     "greeting": "Hola, soy Alan Parra",
-    "title": "Arquitecto de Software & Desarrollador Full-Stack",
-    "bio": "Con más de 9 años de experiencia, me especializo en la construcción de sistemas de software robustos, escalables y de alta disponibilidad. Mi enfoque principal es el backend, utilizando tecnologías como .NET y PHP para crear soluciones seguras y eficientes. Me apasiona el diseño de arquitecturas limpias, la optimización de bases de datos y la implementación de metodologías ágiles para entregar productos de calidad.",
-    "view_resume": "Ver mi Currículum",
+    "title": "Arquitecto de Software y Desarrollador Full-Stack",
+    "bio": "Diseño y entrego sistemas .NET/Azure para equipos de producto y agencias en México, Canadá, Reino Unido y EE.UU. Arquitecto con foco en backend y más de 9 años construyendo APIs, microservicios y Clean Architecture para equipos internacionales remotos.",
+    "view_resume": "Ver mi currículum",
     "download_cv": "Descargar CV (PDF)",
     "view_projects": "Ver proyectos",
     "chips": {
       "years": "9+ años",
       "stack": ".NET / Azure",
-      "cert": "TOGAF"
+      "cert": "TOGAF",
+      "remote": "Abierto a remoto"
+    },
+    "availability": {
+      "location": "Basado en México (CST / UTC−6)",
+      "markets": "Disponible en remoto: Reino Unido · Canadá · México · EE.UU. · UE",
+      "overlap": "Coincidencia horaria: mañanas Reino Unido · tardes Canadá · horario laboral México",
+      "visa": "Abierto a contratos remotos y dispuesto a reubicarme (Reino Unido · Canadá · México · EE.UU. · UE)"
+    },
+    "english_proof": {
+      "title": "Entrega profesional en inglés",
+      "text": "Escribo y presento decisiones técnicas en inglés para equipos internacionales (MCER B2+, inglés escrito profesional). Lee los estudios de caso o mira un recorrido corto del sistema.",
+      "cta_cases": "Ver estudios de caso",
+      "cta_video": "Ver recorrido del sistema",
+      "video_pending": "El recorrido en vídeo estará disponible pronto; los estudios de caso ya están en inglés."
     }
   },
+  "testimonials": {
+    "title": "Resultados que importan a las partes interesadas",
+    "description": "Impacto de entregas internacionales recientes: sistemas en producción, no jerga de moda.",
+    "items": [
+      {
+        "quote": "Se recuperó casi la mitad de la base de usuarios de la aplicación y del sitio al corregir errores críticos y mejorar la experiencia de usuario para una marca minorista canadiense.",
+        "attribution": "Impacto · El Asturiano / NUTS · Toronto (remoto)"
+      },
+      {
+        "quote": "Arquitectura integral de comercio electrónico y CRM con más de 300 usuarios activos diarios y crecimiento semanal sostenido.",
+        "attribution": "Impacto · VOGUEX · Plataforma marketplace"
+      },
+      {
+        "quote": "Las pruebas automatizadas subieron la cobertura y redujeron los defectos en producción cerca de un 30 % en un CRM a medida.",
+        "attribution": "Impacto · OLEOFINOS · Modernización de CRM"
+      }
+    ]
+  },
   "experience": {
-    "title": "Tecnologías y Experiencia",
-    "description": "A lo largo de mi carrera, he trabajado con una amplia gama de herramientas y tecnologías que me permiten abordar proyectos complejos desde diferentes ángulos.",
+    "title": "Tecnologías y experiencia",
+    "description": "El conjunto de tecnologías con el que diseño, construyo y opero sistemas en producción, además de herramientas que he usado cuando el proyecto lo requiere.",
+    "primary_title": "Stack principal de entrega",
+    "primary_description": "Lo que priorizo en encargos de arquitectura y full-stack.",
+    "secondary_title": "También usado en producción",
+    "secondary_description": "Plataformas y herramientas adicionales de trabajo con clientes y productos.",
     "groups": {
       "backend": "Backend",
       "frontend": "Frontend",
       "desktop": "Multiplataforma",
-      "ecommerce": "E-commerce",
+      "ecommerce": "Comercio electrónico",
       "data": "Bases de datos",
       "infra": "Infraestructura",
       "devops": "Observabilidad y CI/CD",
-      "ai": "Inteligencia artificial"
+      "ai": "IA y automatización"
     }
   },
   "projects": {
-    "title": "Proyectos Destacados",
-    "description": "Una selección de proyectos en los que he trabajado, demostrando mi capacidad para entregar soluciones en diversas industrias y plataformas.",
-    "button": "Ver más",
+    "title": "Proyectos destacados",
+    "description": "Trabajo seleccionado en Canadá, EE.UU. y México. Abre un estudio de caso para ver el problema, la arquitectura y los resultados.",
+    "button": "Estudio de caso",
+    "external": "Sitio en vivo",
+    "back": "Volver a proyectos",
+    "built_with": "Este portafolio está hecho con React y TypeScript.",
+    "sections": {
+      "problem": "Problema",
+      "role": "Rol",
+      "architecture": "Arquitectura",
+      "outcome": "Resultado",
+      "components": "Componentes clave",
+      "stack": "Stack"
+    },
     "items": {
       "mazamitla": {
         "title": "Mazamitla Sierra Tours",
-        "desc": "Plataforma de tours y reservaciones"
+        "desc": "Plataforma integral de tours y reservaciones"
       },
       "voguex": {
         "title": "Voguex",
-        "desc": "Marketplace de bodas"
+        "desc": "Marketplace web de bodas y CRM en evolución"
       },
       "asturiano": {
         "title": "Tiendas El Asturiano",
-        "desc": "Apps móviles y ecommerce"
+        "desc": "Aplicaciones móviles y comercio electrónico para Canadá"
       },
       "macclipboard": {
         "title": "MacClipboard",
-        "desc": "Proyecto open source para Mac"
-      },
-      "portfolio": {
-        "title": "Portafolio personal",
-        "desc": "Este portafolio, hecho con React y TypeScript"
+        "desc": "Gestor de portapapeles local para macOS · Avalonia · puentes MCP/IA"
       },
       "helpdesk": {
         "title": "Help Desk",
-        "desc": "Sistema de tickets open source"
+        "desc": "Sistema de tickets de código abierto"
       },
       "pinochueco": {
         "title": "Pinochueco",
@@ -73,60 +116,174 @@
       },
       "simplestock": {
         "title": "SimpleStock",
-        "desc": "Sistema de inventarios open source"
+        "desc": "Sistema de inventarios de código abierto"
+      }
+    },
+    "caseStudies": {
+      "asturiano": {
+        "subtitle": "Recuperación de comercio electrónico y móvil retail en Canadá",
+        "problem": "El Asturiano necesitaba estabilidad en el comercio electrónico y en las aplicaciones para el mercado canadiense tras defectos críticos que erosionaron la confianza y el tráfico. La entrega de la agencia debía alinearse a metas comerciales bajo alta demanda.",
+        "role": "Desarrollador full-stack y líder técnico de la cuenta en NUTS (Toronto, remoto): priorización de correcciones, decisiones de arquitectura y ritmo de entrega ágil.",
+        "architecture": "Superficies web y móvil full-stack integradas a flujos de comercio electrónico, con énfasis en estabilidad, experiencia de usuario y entrega mantenible en un entorno de agencia.",
+        "outcome": "Se recuperó el 45 % de la base de usuarios de la aplicación y del sitio al corregir errores críticos y mejorar la experiencia, alineando lo técnico a objetivos de negocio.",
+        "stack": ["React Native", "Shopify", "Web full-stack", "Entrega ágil"],
+        "metrics": [
+          { "label": "Base de usuarios recuperada", "value": "45 %" },
+          { "label": "Mercado", "value": "Canadá" },
+          { "label": "Modo", "value": "Remoto" }
+        ],
+        "components": [
+          "Tienda de comercio electrónico y aplicaciones móviles",
+          "Clasificación de errores críticos y correcciones de experiencia de usuario",
+          "Liderazgo técnico alineado a indicadores comerciales"
+        ]
+      },
+      "voguex": {
+        "subtitle": "Plataforma web marketplace de bodas y CRM en evolución",
+        "problem": "VOGUEX necesitaba un marketplace de bodas y un CRM escalable que pudiera seguir evolucionando con el negocio, sin el coste de mantener clientes móviles.",
+        "role": "Arquitecto de software y desarrollador full-stack (proyecto en curso): ciclo de vida del software, decisiones técnicas, mentoría y evolución continua de la plataforma web y el CRM.",
+        "architecture": "Producto 100 % web con Analog (metaframework Angular) en el front, APIs NestJS y servicios C#/.NET, Clean Architecture de extremo a extremo. Se retiró el móvil; el foco es la plataforma web más un CRM en evolución activa, con el asistente de IA Dafne donde aporta valor.",
+        "outcome": "Arquitectura en producción con más de 300 usuarios activos diarios y crecimiento semanal de operaciones superior al 5 %. El CRM sigue evolucionando; mentoría junior mediante revisiones de código y Clean Architecture.",
+        "stack": ["Analog", "NestJS", "C# / .NET", "CRM", "Clean Architecture"],
+        "metrics": [
+          { "label": "Usuarios activos diarios", "value": "300+" },
+          { "label": "Crecimiento de operaciones semanal", "value": "5 %+" },
+          { "label": "Estado", "value": "En curso" }
+        ],
+        "components": [
+          "Plataforma web marketplace de bodas",
+          "CRM en evolución",
+          "Servicios NestJS + C#/.NET",
+          "Asistente de IA Dafne",
+          "Ciclo de revisión de código y mentoría"
+        ]
+      },
+      "mazamitla": {
+        "subtitle": "Plataforma de ventas y operaciones de tours",
+        "problem": "Un operador turístico necesitaba una plataforma integral de ventas y administración para escalar reservaciones y la operación diaria más allá de herramientas improvisadas.",
+        "role": "Responsabilidad arquitectónica y full-stack de la plataforma de ventas y administración.",
+        "architecture": "Plataforma web integral con reservaciones de cara al cliente y back-office de administración, diseñada para escalar con la demanda.",
+        "outcome": "Plataforma en producción que permitió escalar las operaciones de forma significativa; sigue activa para tours y reservaciones.",
+        "stack": ["Web full-stack", "Reservaciones", "Operaciones de administración"],
+        "metrics": [
+          { "label": "Alcance", "value": "Plataforma integral" },
+          { "label": "Mercado", "value": "Turismo MX" },
+          { "label": "Estado", "value": "En vivo" }
+        ],
+        "components": [
+          "Flujos públicos de tours y reservas",
+          "Back office de administración",
+          "Ruta de escalamiento operativo"
+        ]
+      },
+      "macclipboard": {
+        "subtitle": "Win+V para macOS: producto local con puentes de IA",
+        "problem": "macOS no trae un historial de portapapeles pulido como Win+V. Hace falta historial multimformato (texto, imágenes, archivos), privacidad por defecto e integraciones opcionales con agentes, sin telemetría en la nube.",
+        "role": "Dueño de producto e ingeniero en solitario: experiencia de usuario, arquitectura Avalonia/.NET, empaquetado para macOS, CI/CD, documentación de seguridad y proceso de publicación de código abierto.",
+        "architecture": "Avalonia 11 + ReactiveUI/DynamicData (MVVM) en .NET 8; EF Core + SQLite en Application Support; atajos globales con SharpHook; pegado con CoreGraphics + Accessibility; servidor MacClipboardMcp (stdio) y puentes Ask AI (Cursor/OpenCode) detrás de opciones de activación voluntaria. Reglas de dominio: deduplicación por huella, fijado frente a cifrado AES-256, retención y poda, e ignorar aplicaciones de contraseñas.",
+        "outcome": "Producto publicado como .app/DMG autocontenido osx-arm64 con documentación Gatekeeper, CI en macOS (compilación + xUnit), README bilingüe, higiene SECURITY/CONTRIBUTING y modelo de amenazas explícito: oficio de producto de escritorio de punta a punta, no solo una demostración.",
+        "stack": ["Avalonia 11", ".NET 8", "EF Core + SQLite", "ReactiveUI", "SharpHook", "MCP", "Cursor / OpenCode"],
+        "metrics": [
+          { "label": "Privacidad", "value": "Solo local" },
+          { "label": "Formatos", "value": "Texto · Imagen · Archivo" },
+          { "label": "Entrega", "value": ".app + DMG CI" }
+        ],
+        "components": [
+          "Captura multimformato con deduplicación inteligente y promoción LIFO",
+          "Fijado, cifrado AES-256, pausa de captura e ignore de aplicaciones de credenciales",
+          "Atajo global y experiencia de agente en el menú (LSUIElement)",
+          "MCP CopyToClipboard y puentes Ask AI (activación voluntaria)",
+          "Empaquetado macOS, documentación Gatekeeper y automatización de publicación"
+        ]
+      },
+      "helpdesk": {
+        "subtitle": "Sistema de tickets de código abierto",
+        "problem": "Los equipos necesitan una base de tickets autoalojable sin quedar atados a un proveedor de software como servicio.",
+        "role": "Autor de un help desk / sistema de tickets de código abierto para aprendizaje y despliegue práctico.",
+        "architecture": "Ciclo de vida de tickets (crear, asignar, resolver) con estructura full-stack mantenible orientada a la claridad.",
+        "outcome": "Repositorio público para bifurcar, entender flujos de tickets y extenderlo a un uso real.",
+        "stack": ["Full-stack", "Flujos de tickets", "Código abierto"],
+        "metrics": [
+          { "label": "Modelo", "value": "Código abierto" },
+          { "label": "Foco", "value": "Tickets" },
+          { "label": "Audiencia", "value": "Desarrolladores" }
+        ],
+        "components": [
+          "Ciclo de vida de tickets",
+          "Flujos de agente y administración",
+          "Código extensible"
+        ]
+      },
+      "simplestock": {
+        "subtitle": "Sistema de inventarios de código abierto",
+        "problem": "Los equipos pequeños suelen necesitar control de inventario sin el coste de un ERP empresarial.",
+        "role": "Autor de SimpleStock: inventario de código abierto enfocado en claridad y operaciones prácticas de existencias.",
+        "architecture": "Primitivas de inventario (artículos, niveles, movimientos) estructuradas para legibilidad y extensión.",
+        "outcome": "Plantilla pública de inventario que muestra pensamiento de producto más allá del trabajo facturable.",
+        "stack": ["Dominio de inventario", "Full-stack", "Código abierto"],
+        "metrics": [
+          { "label": "Modelo", "value": "Código abierto" },
+          { "label": "Dominio", "value": "Inventario" },
+          { "label": "Audiencia", "value": "PyMEs / aprendices" }
+        ],
+        "components": [
+          "Artículos y niveles de existencias",
+          "Seguimiento de movimientos",
+          "Modelo de dominio extensible"
+        ]
       }
     }
   },
   "resume": {
     "title": "Currículum",
-    "description": "Arquitecto de Software y Desarrollador Full-Stack con más de 9 años de experiencia entregando soluciones end-to-end para equipos y mercados internacionales.",
+    "description": "Arquitecto de software y desarrollador full-stack con más de 9 años entregando soluciones integrales para equipos en México, Canadá, EE.UU. y encargos remotos en Reino Unido y la UE.",
     "download": "Descargar CV (PDF)",
     "summary": {
       "title": "Perfil",
-      "text": "Arquitecto de Software y Desarrollador Full-Stack con +9 años de experiencia en diseño de soluciones E2E, desarrollo de software y liderazgo técnico. Especialista en .NET/C#, JavaScript/TypeScript, APIs, microservicios, Clean Architecture y Azure, con experiencia en CI/CD, optimización de sistemas y entornos Agile. Certificado en TOGAF y Azure Solutions Architect Expert, con trayectoria liderando decisiones técnicas, mentoría de desarrolladores y desarrollo de soluciones escalables para equipos y mercados internacionales."
+      "text": "Arquitecto de software y desarrollador full-stack con más de 9 años en diseño integral, entrega y liderazgo técnico. Especialista en .NET/C#, TypeScript, APIs, microservicios, Clean Architecture y Azure. Entrega remota comprobada con equipos en Toronto y Phoenix, mentoría y sistemas escalables para mercados internacionales. Certificado TOGAF y Azure Solutions Architect Expert. Inglés escrito profesional para revisiones de arquitectura y partes interesadas (MCER B2+)."
     },
     "experience": {
       "title": "Experiencia",
       "items": [
         {
-          "role": "Arquitecto de Software y Full Stack Developer",
-          "company": "VOGUEX (Proyecto)",
+          "role": "Arquitecto de software y desarrollador full-stack",
+          "company": "VOGUEX (proyecto)",
           "period": "12/2025 - Presente",
-          "location": "",
+          "location": "Remoto · México",
           "bullets": [
-            "Supervisar el SDLC y las decisiones técnicas, asegurando soluciones escalables, calidad de código y entregas oportunas.",
-            "Liderar el desarrollo de Dafne, asistente profesional basado en IA integrado a la plataforma para fortalecer la interacción del usuario.",
-            "Diseñar soluciones multiplataforma con .NET MAUI y React Native, optimizando interfaces y comportamiento funcional.",
+            "Supervisar el ciclo de vida del software y las decisiones técnicas de la plataforma web y el CRM, asegurando soluciones escalables, calidad de código y entregas oportunas.",
+            "Evolucionar el stack del producto hacia Analog, NestJS y C#/.NET tras retirar los clientes móviles a favor de una plataforma web enfocada.",
+            "Liderar la evolución continua del CRM y de Dafne, asistente de IA integrado a la plataforma para fortalecer la interacción del usuario.",
             "Guiar a desarrolladores junior mediante revisiones de código y principios de Clean Architecture."
           ]
         },
         {
-          "role": "Desarrollador Full-Stack",
-          "company": "NUTS (Agencia de Marketing)",
+          "role": "Desarrollador full-stack",
+          "company": "NUTS (agencia de marketing)",
           "period": "07/2025 - 12/2025",
-          "location": "Toronto, Ontario (Remoto)",
+          "location": "Toronto, Ontario (remoto)",
           "bullets": [
             "Liderar técnicamente la cuenta El Asturiano, alineando decisiones de desarrollo con objetivos comerciales para el mercado canadiense.",
-            "Desarrollar arquitecturas full-stack escalables, traduciendo requerimientos de negocio en soluciones técnicas.",
-            "Optimizar flujos de desarrollo Agile para agilizar entregas en un entorno de agencia de alta demanda."
+            "Desarrollar arquitecturas full-stack escalables, traduciendo requisitos de negocio en soluciones técnicas.",
+            "Optimizar flujos de desarrollo ágil para agilizar entregas en un entorno de agencia de alta demanda."
           ]
         },
         {
-          "role": "Desarrollador Web",
-          "company": "OLEOFINOS (Proyecto)",
+          "role": "Desarrollador web",
+          "company": "OLEOFINOS (proyecto)",
           "period": "09/2024 - 07/2025",
-          "location": "",
+          "location": "Remoto · México",
           "bullets": [
-            "Desarrollar un CRM personalizado, reduciendo los costos de mantenimiento en 10%.",
+            "Desarrollar un CRM personalizado, reduciendo los costes de mantenimiento en un 10 %.",
             "Diseñar modelos de datos y componentes de aplicación orientados a facilitar la mantenibilidad y evolución del CRM.",
             "Aplicar prácticas de calidad de software para detectar defectos antes de su liberación a producción."
           ]
         },
         {
-          "role": "Lead Software Developer",
-          "company": "TEOPM (Proyecto)",
+          "role": "Desarrollador de software líder",
+          "company": "TEOPM (proyecto)",
           "period": "03/2023 - 03/2024",
-          "location": "Phoenix, Arizona (Remoto)",
+          "location": "Phoenix, Arizona (remoto)",
           "bullets": [
             "Diseñar y liderar la implementación técnica de Geo CX, asegurando escalabilidad y rendimiento del sistema.",
             "Mentorizar desarrolladores junior en mejores prácticas de arquitectura, estándares de código y Clean Architecture.",
@@ -134,18 +291,26 @@
           ]
         },
         {
-          "role": "Desarrollador Web Full-Stack",
+          "role": "Desarrollador web full-stack",
           "company": "FLEXIMATIC",
           "period": "03/2022 - 03/2023",
-          "location": "",
-          "bullets": []
+          "location": "México",
+          "bullets": [
+            "Construir y mantener aplicaciones web full-stack para operaciones internas y flujos de cara al cliente.",
+            "Implementar funcionalidades en la interfaz y en servicios de backend con foco en fiabilidad y código mantenible.",
+            "Colaborar con las partes interesadas para traducir requisitos operativos en entregas incrementales."
+          ]
         },
         {
           "role": "Desarrollador .NET",
           "company": "RADIAL TIRES",
           "period": "08/2021 - 03/2022",
-          "location": "",
-          "bullets": []
+          "location": "México",
+          "bullets": [
+            "Desarrollar y mantener aplicaciones .NET que soportan procesos de negocio en contexto manufacturero.",
+            "Trabajar con modelos de datos SQL y capas de servicio para entregar incrementos estables.",
+            "Aplicar estándares de código y participar en ciclos de revisión para mantener sistemas productivos sanos."
+          ]
         }
       ]
     },
@@ -153,16 +318,16 @@
       "title": "Proyectos",
       "items": [
         {
-          "name": "MacClipboard",
+          "name": "MacClipboardMonitor",
           "period": "Presente",
-          "url": "",
-          "description": "Desarrollo de MacClipboardMonitor, una utilidad nativa para macOS que aprovecha Avalonia UI y SQLite para un rendimiento de escritorio optimizado."
+          "url": "https://github.com/Alan250812GPR/MacClipboardMonitorByAP",
+          "description": "Gestor de portapapeles de código abierto para macOS (estilo Win+V): Avalonia/.NET 8, SQLite local, fijado y cifrado, puentes MCP + Ask AI, empaquetado .app/DMG con CI en macOS."
         },
         {
           "name": "Mazamitla Tours",
           "period": "2023 - 2026",
           "url": "https://mazamitlasierratours.com",
-          "description": "Desarrollo arquitectónico y full-stack de una plataforma E2E de ventas y administración, implementando soluciones que permitieron escalar las operaciones significativamente."
+          "description": "Desarrollo arquitectónico y full-stack de una plataforma integral de ventas y administración, implementando soluciones que permitieron escalar las operaciones significativamente."
         }
       ]
     },
@@ -171,15 +336,15 @@
       "items": [
         {
           "company": "VOGUEX",
-          "text": "Diseñé la arquitectura E2E de la plataforma de e-commerce y CRM, soportando +300 usuarios activos diarios y un crecimiento de +5% en operaciones de manera semanal."
+          "text": "Diseñé la arquitectura integral de la plataforma de comercio electrónico y CRM, soportando más de 300 usuarios activos diarios y un crecimiento de más del 5 % en operaciones de manera semanal."
         },
         {
           "company": "NUTS",
-          "text": "Recuperé 45% de la base de usuarios de la app y sitio web de El Asturiano mediante la corrección de errores críticos y la mejora de la experiencia del usuario."
+          "text": "Recuperé el 45 % de la base de usuarios de la aplicación y del sitio web de El Asturiano mediante la corrección de errores críticos y la mejora de la experiencia del usuario."
         },
         {
           "company": "OLEOFINOS",
-          "text": "Implementé pruebas automatizadas, alcanzando 20% de cobertura de código y reduciendo errores de producción en 30%."
+          "text": "Implementé pruebas automatizadas, alcanzando un 20 % de cobertura de código y reduciendo errores de producción en un 30 %."
         }
       ]
     },
@@ -187,19 +352,19 @@
       "title": "Herramientas",
       "groups": [
         {
-          "group": "Lenguajes y Plataformas",
+          "group": "Lenguajes y plataformas",
           "items": "C#, .NET 8/9, PHP, JavaScript, TypeScript, SQL, Java, Kotlin, WinDev, Bash"
         },
         {
-          "group": "Frameworks y Tecnologías",
+          "group": "Frameworks y tecnologías",
           "items": "Node.js, NestJS, Laravel, Magento, React, Angular, Analog, .NET MAUI, Avalonia UI, React Native, SQLite, TailwindCSS"
         },
         {
-          "group": "Cloud y DevOps",
+          "group": "Nube y DevOps",
           "items": "Microsoft Azure, Docker, CI/CD"
         },
         {
-          "group": "Seguridad y Autenticación",
+          "group": "Seguridad y autenticación",
           "items": "OAuth, SAML, LDAP, Kerberos"
         }
       ]
@@ -209,40 +374,40 @@
       "technical": "Técnicas",
       "soft": "Interpersonales",
       "technical_items": [
-        "Arquitectura de Software",
-        "Arquitectura de Microservicios",
+        "Arquitectura de software",
+        "Arquitectura de microservicios",
         "Clean Architecture",
-        "Arquitectura Hexagonal",
-        "Diseño y Desarrollo de APIs RESTful",
-        "Software Development Life Cycle (SDLC)",
-        "Diseño de Modelos de Datos",
-        "Integración Continua y Despliegue Continuo",
-        "Desarrollo Full-Stack",
-        "Desarrollo Multiplataforma",
-        "Pruebas Automatizadas",
-        "Calidad de Código",
-        "Optimización de Rendimiento",
-        "Diseño de Sistemas Escalables",
+        "Arquitectura hexagonal",
+        "Diseño y desarrollo de APIs REST",
+        "Ciclo de vida del desarrollo de software (SDLC)",
+        "Diseño de modelos de datos",
+        "Integración continua y despliegue continuo",
+        "Desarrollo full-stack",
+        "Desarrollo multiplataforma",
+        "Pruebas automatizadas",
+        "Calidad de código",
+        "Optimización de rendimiento",
+        "Diseño de sistemas escalables",
         "Principios SOLID",
-        "Metodologías Agile",
-        "Seguridad de Aplicaciones",
-        "Mentoría Técnica",
-        "Revisión de Código",
+        "Metodologías ágiles",
+        "Seguridad de aplicaciones",
+        "Mentoría técnica",
+        "Revisión de código",
         "DevSecOps"
       ],
       "soft_items": [
-        "Liderazgo Técnico",
-        "Mentoría y Desarrollo de Talento",
-        "Resolución de Problemas Complejos",
-        "Pensamiento Analítico",
-        "Toma de Decisiones",
-        "Comunicación Técnica",
-        "Colaboración Multidisciplinaria",
-        "Gestión de Stakeholders",
+        "Liderazgo técnico",
+        "Mentoría y desarrollo de talento",
+        "Resolución de problemas complejos",
+        "Pensamiento analítico",
+        "Toma de decisiones",
+        "Comunicación técnica",
+        "Colaboración multidisciplinaria",
+        "Gestión de partes interesadas",
         "Adaptabilidad",
-        "Mejora Continua",
-        "Orientación a Calidad",
-        "Trabajo en Equipos Internacionales"
+        "Mejora continua",
+        "Orientación a la calidad",
+        "Trabajo en equipos internacionales"
       ]
     },
     "certifications": {
@@ -259,7 +424,7 @@
       "title": "Educación",
       "items": [
         {
-          "degree": "Estudios en Tecnologías de la Información",
+          "degree": "Estudios en tecnologías de la información",
           "school": "Universidad de Guadalajara",
           "period": "2014 - 2018"
         }
@@ -268,7 +433,7 @@
     "languages": {
       "title": "Idiomas",
       "items": [
-        { "name": "Inglés", "level": "B2" },
+        { "name": "Inglés", "level": "B2+ · Escrito profesional" },
         { "name": "Español", "level": "Nativo" }
       ]
     }
@@ -277,31 +442,42 @@
     "rights": "Alan Parra. Todos los derechos reservados."
   },
   "socials": {
-    "linkedin": "Ir a perfil de LinkedIn",
-    "github": "Ir a perfil de GitHub",
-    "whatsapp": "Enviar mensaje por WhatsApp"
+    "linkedin": "Ir al perfil de LinkedIn",
+    "github": "Ir al perfil de GitHub",
+    "whatsapp": "Enviar mensaje por WhatsApp",
+    "email": "Enviar correo"
   },
   "cta": {
-    "title": "¿Necesitas que desarrolle tu proyecto?",
-    "subtitle": "Agenda una llamada conmigo y hablemos de cómo puedo ayudarte a llevar tu idea a producción con una arquitectura robusta y escalable.",
-    "button": "Agenda una llamada conmigo"
+    "title": "Trabajemos juntos",
+    "subtitle": "¿Contratas arquitectura o full-stack en remoto, o necesitas un producto con una base sólida en .NET/Azure? Elige el camino.",
+    "hire_title": "Contrátame",
+    "hire_subtitle": "Roles y contratos · Reino Unido · Canadá · México · EE.UU. · UE",
+    "hire_button": "Llamada introductoria / LinkedIn",
+    "build_title": "Construyamos",
+    "build_subtitle": "Productos, plataformas y arquitectura",
+    "build_button": "Agendar llamada de proyecto",
+    "trust": "Mentalidad de entrega segura: Clean Architecture, controles de calidad y manejo consciente del RGPD para productos orientados al Reino Unido y la UE.",
+    "email_label": "O escríbeme"
   },
   "seo": {
     "home": {
-      "title": "Arquitecto de Software & Desarrollador Full-Stack",
-      "description": "Arquitecto de Software y Desarrollador Full-Stack con +9 años de experiencia en .NET, C#, Azure, APIs y microservicios. Abierto a oportunidades en Europa."
+      "title": "Arquitecto de software y desarrollador full-stack",
+      "description": "Arquitecto de software (.NET, Azure, TOGAF) con más de 9 años entregando para México, Canadá, Reino Unido y EE.UU. Remoto · Clean Architecture · APIs y microservicios."
     },
     "experience": {
-      "title": "Tecnologías y Experiencia",
-      "description": "Stack tecnológico de Alan Parra: .NET, C#, PHP, Laravel, React, Angular, Azure, Docker, RabbitMQ y más. Más de 9 años construyendo software robusto."
+      "title": "Tecnologías y experiencia",
+      "description": "Stack principal: .NET, C#, Azure, React, TypeScript, SQL, Docker y CI/CD, además de experiencia en PHP, móvil y comercio electrónico."
     },
     "projects": {
-      "title": "Proyectos Destacados",
-      "description": "Proyectos destacados de Alan Parra: e-commerce, marketplaces, CRMs y herramientas open source desarrolladas con .NET, React y React Native."
+      "title": "Proyectos destacados",
+      "description": "Estudios de caso: recuperación de comercio electrónico en Canadá, marketplace Voguex (Analog, Nest, C#), plataformas turísticas y herramientas de código abierto."
     },
     "resume": {
       "title": "Currículum",
-      "description": "Currículum de Alan Parra: Arquitecto de Software certificado en TOGAF y Azure Solutions Architect Expert, con +9 años de experiencia full-stack."
+      "description": "Alan Parra — arquitecto de software, TOGAF y Azure Solutions Architect Expert. Experiencia remota con equipos en Toronto y Phoenix. CV en inglés y español."
+    },
+    "caseStudy": {
+      "titleSuffix": "Estudio de caso"
     }
   }
 }

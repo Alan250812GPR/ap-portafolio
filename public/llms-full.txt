@@ -1,36 +1,32 @@
 # Alan Parra — Full Profile
 
-> Software Architect & Full-Stack Developer with 9+ years of experience delivering end-to-end solutions for international teams and markets. Certified in TOGAF and Azure Solutions Architect Expert.
+> Software Architect & Full-Stack Developer with 9+ years delivering end-to-end .NET/Azure solutions for Mexico, Canada, the UK and the US. Certified in TOGAF and Azure Solutions Architect Expert.
 
 ## About
 
-Alan Parra is a Software Architect and Full-Stack Developer specializing in backend systems built with .NET/C# and PHP. He designs robust, scalable and high-availability software, focusing on clean architecture, database optimization and Agile delivery.
+Alan Parra designs and ships .NET/Azure systems for product teams and agencies. Backend-first architect focused on APIs, microservices, Clean Architecture and international remote delivery.
 
 - **Name:** Alan Parra (Alan Gilberto Parra Robledo)
 - **Role:** Software Architect & Full-Stack Developer
-- **Location:** Remote (Mexico, CST timezone) — open to opportunities across Europe and North America
+- **Location:** Mexico (CST / UTC−6) — remote-ready for UK, Canada, Mexico, USA and EU
+- **Relocation:** Willing to relocate (UK · Canada · Mexico · USA · EU)
+- **Overlap:** UK mornings · Canada afternoons · Mexico business hours
 - **Experience:** 9+ years
-- **Languages:** Spanish (native), English (B2)
+- **Languages:** Spanish (native), English (B2+ professional written)
 
 ## Core Skills
 
-### Backend
-.NET / C#, PHP, Laravel, Symfony, Node.js / NestJS, Java, Kotlin
+### Primary delivery stack
+.NET / C#, Azure, TypeScript, React, SQL Server, Docker, Azure DevOps, GitHub Actions
 
-### Frontend
-React, Angular, React Native, .NET MAUI, Avalonia UI, TypeScript, JavaScript, TailwindCSS
-
-### Cloud & DevOps
-Microsoft Azure, Docker, CI/CD
+### Also used
+PHP (Laravel, Symfony), NestJS, Java, Kotlin, React Native, Next.js, Angular, Magento, Shopify, Avalonia UI, .NET MAUI, RabbitMQ, Terraform, Datadog
 
 ### Architecture
 Clean Architecture, Hexagonal Architecture, Microservices, RESTful API design, Scalable System Design, Data Modeling, SOLID Principles
 
 ### Security
-OAuth, SAML, LDAP, Kerberos, DevSecOps, Application Security
-
-### Other
-SDLC, Automated Testing, Code Quality, Performance Optimization, Agile Methodologies, Technical Mentoring, Code Review
+OAuth, SAML, LDAP, Kerberos, DevSecOps, Application Security, GDPR-aware delivery for UK/EU-facing products
 
 ## Certifications
 - ISO 9001 & ISO 32000 Certifications (2025)
@@ -39,28 +35,22 @@ SDLC, Automated Testing, Code Quality, Performance Optimization, Agile Methodolo
 - Azure Solutions Architect Expert — Microsoft (2024)
 - CCNA (Cisco Certified Network Associate) — Cisco (2021)
 
-## Notable Projects
-- **Mazamitla Sierra Tours** — tours and booking platform (https://mazamitlasierratours.com)
-- **Voguex** — wedding marketplace (https://voguex.com)
-- **Tiendas El Asturiano** — mobile apps & e-commerce (https://tiendaselasturiano.com)
-- **MacClipboard** — open source macOS utility (https://github.com/Alan250812GPR/MacClipboardMonitorByAP)
-- **Help Desk** — open source ticketing system (https://github.com/Alan250812GPR/HelpDesk)
-- **SimpleStock** — open source inventory system (https://github.com/Alan250812GPR/SimpleStock)
-
-## Services
-- Software architecture consulting
-- Full-stack development
-- API & microservices design
-- System modernization & performance optimization
-- Technical leadership & team mentoring
+## Case Studies
+- Tiendas El Asturiano / NUTS (Toronto remote) — recovered 45% of app/website user base
+- Voguex (ongoing) — wedding marketplace web platform + evolving CRM (Analog, NestJS, C#), 300+ DAU
+- MacClipboardMonitor — Win+V-style macOS clipboard: Avalonia/.NET 8, local SQLite, pin/AES encrypt, MCP + Ask AI bridges, .app/DMG + macOS CI
+- Mazamitla Sierra Tours — end-to-end tours and reservations platform
+- Help Desk, SimpleStock — open source utilities
 
 ## Contact
+- Email: alan.2500gpr@gmail.com
 - LinkedIn: https://www.linkedin.com/in/alan-g-parra-robledo-617a4a138/
 - GitHub: https://github.com/Alan250812GPR
 - WhatsApp: https://wa.me/+523861217815
+- Calendar: https://calendar.app.google/awNMSrCgsbb9oqMe7
 
-## Links
-- Home: https://ap-portafolio.vercel.app/
-- Experience: https://ap-portafolio.vercel.app/experience
-- Projects: https://ap-portafolio.vercel.app/projects
-- Resume: https://ap-portafolio.vercel.app/resume
+## Site
+- https://ap-portafolio.vercel.app/
+- https://ap-portafolio.vercel.app/experience
+- https://ap-portafolio.vercel.app/projects
+- https://ap-portafolio.vercel.app/resume

@@ -2,13 +2,26 @@ import React from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import { motion } from 'motion/react';
-import { ArrowRight, Download, FileText } from 'lucide-react';
+import { ArrowRight, Download, FileText, Globe2, Clock3, MapPin } from 'lucide-react';
 import Seo from '@/components/atoms/Seo';
+import Testimonials from '@/components/molecules/Testimonials';
+import EnglishProof from '@/components/molecules/EnglishProof';
 import { fadeUp, stagger } from '@/motion';
 import { useResumePdf } from '@/hooks/useResumePdf';
 import AlanParraProfile from '../assets/AlanParraProfile.jpg';
 
-const chips = ['home.chips.years', 'home.chips.stack', 'home.chips.cert'] as const;
+const chips = [
+  'home.chips.years',
+  'home.chips.stack',
+  'home.chips.cert',
+  'home.chips.remote',
+] as const;
+
+const availabilityKeys = [
+  { key: 'home.availability.location', icon: MapPin },
+  { key: 'home.availability.markets', icon: Globe2 },
+  { key: 'home.availability.overlap', icon: Clock3 },
+] as const;
 
 const Home: React.FC = () => {
   const { t } = useTranslation();
@@ -63,12 +76,35 @@ const Home: React.FC = () => {
         <motion.p variants={fadeUp} className="mt-6 max-w-2xl text-lg text-dark-text-secondary">
           {t('home.bio')}
         </motion.p>
+        <motion.ul
+          variants={fadeUp}
+          className="mt-6 grid w-full max-w-2xl gap-3 text-left sm:grid-cols-1"
+        >
+          {availabilityKeys.map(({ key, icon: Icon }) => (
+            <li
+              key={key}
+              className="flex items-start gap-3 rounded-lg bg-dark-card/80 px-4 py-3 text-sm text-dark-text-secondary ring-1 ring-dark-border"
+            >
+              <Icon className="mt-0.5 h-4 w-4 shrink-0 text-accent-primary" aria-hidden />
+              <span>{t(key)}</span>
+            </li>
+          ))}
+        </motion.ul>
+        <motion.p variants={fadeUp} className="mt-3 text-sm text-dark-text-secondary">
+          {t('home.availability.visa')}
+        </motion.p>
         <motion.div variants={fadeUp} className="mt-8 flex flex-col flex-wrap items-center gap-4 sm:flex-row">
           <Link to="/resume" className="btn-primary">
             <FileText className="h-5 w-5" />
             {t('home.view_resume')}
           </Link>
-          <a href={resumePdf.href} download={resumePdf.filename} target="_blank" rel="noopener noreferrer" className="btn-secondary">
+          <a
+            href={resumePdf.href}
+            download={resumePdf.filename}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-secondary"
+          >
             <Download className="h-5 w-5" />
             {t('home.download_cv')}
           </a>
@@ -83,6 +119,14 @@ const Home: React.FC = () => {
           </Link>
         </motion.div>
       </motion.div>
+
+      <div className="mt-16 w-full max-w-4xl text-left">
+        <EnglishProof />
+      </div>
+
+      <div className="mt-16 w-full max-w-4xl text-left">
+        <Testimonials />
+      </div>
     </div>
   );
 };

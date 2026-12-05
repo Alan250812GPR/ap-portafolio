@@ -13,12 +13,13 @@ import useScrollToTop from '@/hooks/useScrollToTop';
 const Home = lazy(() => import('@/pages/Home'));
 const Experience = lazy(() => import('@/pages/Experience'));
 const Projects = lazy(() => import('@/pages/Projects'));
+const ProjectCaseStudy = lazy(() => import('@/pages/ProjectCaseStudy'));
 const Resume = lazy(() => import('@/pages/Resume'));
 
 function PageSkeleton() {
   const { pathname } = useLocation();
   if (pathname === '/experience') return <ExperienceSkeleton />;
-  if (pathname === '/projects') return <ProjectsSkeleton />;
+  if (pathname.startsWith('/projects')) return <ProjectsSkeleton />;
   if (pathname === '/resume') return <ResumeSkeleton />;
   return <HomeSkeleton />;
 }
@@ -62,6 +63,7 @@ function PageLayout() {
             <Route path="/" element={<Home />} />
             <Route path="/experience" element={<Experience />} />
             <Route path="/projects" element={<Projects />} />
+            <Route path="/projects/:slug" element={<ProjectCaseStudy />} />
             <Route path="/resume" element={<Resume />} />
           </Routes>
           <RoutePause pathname={location.pathname} />

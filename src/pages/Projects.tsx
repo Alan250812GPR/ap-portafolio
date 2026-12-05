@@ -1,22 +1,11 @@
 import React, { useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { Link } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { ArrowUpRight } from 'lucide-react';
 import Seo from '@/components/atoms/Seo';
 import { fadeUp, stagger, viewport } from '@/motion';
-// @ts-ignore
-import GithubIcon from '/githubB.png';
-
-const projectsData = [
-  { id: 'mazamitla', imageUrl: 'https://mazamitlasierratours.com/public/IMG/MzLogos/CompleteLogo-Green.png', url: 'https://mazamitlasierratours.com' },
-  { id: 'voguex', imageUrl: 'https://voguex.com/VoguexColor.svg', url: 'https://voguex.com/' },
-  { id: 'asturiano', imageUrl: 'https://cdn.shopify.com/s/files/1/0719/1183/3756/files/LOGO_ASTURIANO_2023-2_1.png?v=1770309561', url: 'https://tiendaselasturiano.com/' },
-  { id: 'macclipboard', imageUrl: GithubIcon, url: 'https://github.com/Alan250812GPR/MacClipboardMonitorByAP' },
-  { id: 'portfolio', imageUrl: GithubIcon, url: 'https://github.com/Alan250812GPR/ap-portafolio' },
-  { id: 'helpdesk', imageUrl: GithubIcon, url: 'https://github.com/Alan250812GPR/HelpDesk' },
-  { id: 'pinochueco', imageUrl: 'https://pinochueco.com/assets/img/logo.png', url: 'https://pinochueco.com/' },
-  { id: 'simplestock', imageUrl: GithubIcon, url: 'https://github.com/Alan250812GPR/SimpleStock' },
-];
+import { projectsMeta } from '@/config/projects';
 
 const ProjectImage: React.FC<{ src: string; title: string }> = ({ src, title }) => {
   const [imageError, setImageError] = useState(false);
@@ -49,11 +38,14 @@ const ProjectImage: React.FC<{ src: string; title: string }> = ({ src, title }) 
 
 const Projects: React.FC = () => {
   const { t } = useTranslation();
+  const sorted = [...projectsMeta].sort((a, b) => a.order - b.order);
 
   return (
     <div className="container mx-auto min-w-0">
       <Seo title={t('seo.projects.title')} description={t('seo.projects.description')} path="/projects" />
-      <h1 className="text-3xl font-bold tracking-tight text-dark-text-primary sm:text-4xl">{t('projects.title')}</h1>
+      <h1 className="text-3xl font-bold tracking-tight text-dark-text-primary sm:text-4xl">
+        {t('projects.title')}
+      </h1>
       <p className="mt-4 max-w-3xl text-lg text-dark-text-secondary">{t('projects.description')}</p>
       <motion.div
         variants={stagger}
@@ -62,8 +54,45 @@ const Projects: React.FC = () => {
         viewport={viewport}
         className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"
       >
-        {projectsData.map(({ id, imageUrl, url }) => {
+        {sorted.map(({ id, slug, imageUrl, hasCaseStudy, url }) => {
           const title = t(`projects.items.${id}.title`);
+          const CardInner = (
+            <>
+              <div className="relative flex h-40 items-center justify-center overflow-hidden bg-white/5 p-4">
+                <ProjectImage src={imageUrl} title={title} />
+              </div>
+              <div className="flex flex-1 flex-col p-4">
+                <h3 className="break-words text-lg font-bold text-dark-text-primary">{title}</h3>
+                <p className="mt-2 flex-1 text-sm text-dark-text-secondary">
+                  {t(`projects.items.${id}.desc`)}
+                </p>
+                <span className="mt-4 inline-flex items-center gap-2 self-start text-sm font-semibold text-accent-primary transition-colors group-hover:text-accent-hover">
+                  {hasCaseStudy ? t('projects.button') : t('projects.external')}
+                  <ArrowUpRight className="h-4 w-4 motion-safe:transition-transform motion-safe:group-hover:-translate-y-1 motion-safe:group-hover:translate-x-1" />
+                </span>
+              </div>
+            </>
+          );
+
+          const className =
+            'group relative flex flex-col overflow-hidden rounded-lg bg-dark-card shadow-lg';
+
+          if (hasCaseStudy) {
+            return (
+              <motion.div
+                key={id}
+                variants={fadeUp}
+                whileHover={{ y: -4 }}
+                whileTap={{ scale: 0.985 }}
+                transition={{ duration: 0.18, ease: 'easeOut' }}
+              >
+                <Link to={`/projects/${slug}`} className={className}>
+                  {CardInner}
+                </Link>
+              </motion.div>
+            );
+          }
+
           return (
             <motion.a
               key={id}
@@ -74,23 +103,14 @@ const Projects: React.FC = () => {
               whileHover={{ y: -4 }}
               whileTap={{ scale: 0.985 }}
               transition={{ duration: 0.18, ease: 'easeOut' }}
-              className="group relative flex flex-col overflow-hidden rounded-lg bg-dark-card shadow-lg"
+              className={className}
             >
-              <div className="relative flex h-40 items-center justify-center overflow-hidden bg-white/5 p-4">
-                <ProjectImage src={imageUrl} title={title} />
-              </div>
-              <div className="flex flex-1 flex-col p-4">
-                <h3 className="break-words text-lg font-bold text-dark-text-primary">{title}</h3>
-                <p className="mt-2 flex-1 text-sm text-dark-text-secondary">{t(`projects.items.${id}.desc`)}</p>
-                <span className="mt-4 inline-flex items-center gap-2 self-start text-sm font-semibold text-accent-primary transition-colors group-hover:text-accent-hover">
-                  {t('projects.button')}
-                  <ArrowUpRight className="h-4 w-4 motion-safe:transition-transform motion-safe:group-hover:-translate-y-1 motion-safe:group-hover:translate-x-1" />
-                </span>
-              </div>
+              {CardInner}
             </motion.a>
           );
         })}
       </motion.div>
+      <p className="mt-10 text-center text-sm text-dark-text-secondary">{t('projects.built_with')}</p>
     </div>
   );
 };
