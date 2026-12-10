@@ -1,0 +1,20 @@
+---
+description: Use Yarn exclusively; never npm, npx, or pnpm in this project
+alwaysApply: true
+---
+
+# Package manager: Yarn only
+
+This repository uses **Yarn** (`yarn.lock`). Agents and humans must follow that.
+
+## Required
+
+- Install deps: `yarn` / `yarn install`
+- Add packages: `yarn add <pkg>` / `yarn add -D <pkg>`
+- Remove packages: `yarn remove <pkg>`
+- Scripts: `yarn dev`, `yarn build`, `yarn lint`, `yarn preview`
+
+## Forbidden
+
+- Do **not** use `npm`, `npx`, or `pnpm` in this project (commands, docs, or suggested snippets).
+- If an upstream guide (e.g. PostHog wizard) shows npm/npx, translate to the Yarn equivalent (`yarn add`, `yarn dlx` when a one-off CLI is required).

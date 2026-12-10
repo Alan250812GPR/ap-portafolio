@@ -1,5 +1,6 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
+import { usePostHog } from '@posthog/react';
 import { motion } from 'motion/react';
 import { Calendar, Linkedin, Mail } from 'lucide-react';
 import { CALENDAR_LINK, CONTACT_EMAIL, LINKEDIN_URL } from '@/config/site';
@@ -7,6 +8,7 @@ import { fadeUp, viewport } from '@/motion';
 
 const CallToAction: React.FC = () => {
   const { t } = useTranslation();
+  const posthog = usePostHog();
 
   return (
     <motion.section
@@ -32,6 +34,7 @@ const CallToAction: React.FC = () => {
             target="_blank"
             rel="noopener noreferrer"
             className="btn-primary mt-5 w-full"
+            onClick={() => posthog?.capture('cta_hire_clicked')}
           >
             <Linkedin className="h-5 w-5" />
             {t('cta.hire_button')}
@@ -45,6 +48,7 @@ const CallToAction: React.FC = () => {
             target="_blank"
             rel="noopener noreferrer"
             className="btn-secondary mt-5 w-full"
+            onClick={() => posthog?.capture('cta_build_clicked')}
           >
             <Calendar className="h-5 w-5" />
             {t('cta.build_button')}
@@ -61,6 +65,7 @@ const CallToAction: React.FC = () => {
         <a
           href={`mailto:${CONTACT_EMAIL}`}
           className="inline-flex items-center gap-1.5 font-semibold text-accent-primary hover:text-accent-hover"
+          onClick={() => posthog?.capture('cta_email_clicked')}
         >
           <Mail className="h-4 w-4" aria-hidden />
           {CONTACT_EMAIL}

@@ -8,6 +8,7 @@ import CallToAction from '@/components/molecules/CallToAction';
 import SceneBackground from '@/components/atoms/SceneBackground';
 import { ExperienceSkeleton, HomeSkeleton, ProjectsSkeleton, ResumeSkeleton } from '@/components/atoms/Skeleton';
 import WelcomeScramble from '@/components/atoms/WelcomeScramble';
+import PostHogPageview from '@/components/atoms/PostHogPageview';
 import useScrollToTop from '@/hooks/useScrollToTop';
 
 const Home = lazy(() => import('@/pages/Home'));
@@ -85,6 +86,7 @@ function App() {
     <MotionConfig reducedMotion="user">
     <WelcomeScramble />
     <Router>
+      <PostHogPageview />
       <div className="grid min-h-screen w-full md:grid-cols-[280px_minmax(0,1fr)]">
         <Sidebar />
         <div className="relative z-0 flex min-w-0 flex-col">
