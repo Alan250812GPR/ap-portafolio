@@ -19,8 +19,18 @@ export function initPostHog() {
     api_host: apiHost,
     defaults: '2026-08-30',
     capture_pageview: false,
+    capture_pageleave: true,
     person_profiles: 'identified_only',
+    autocapture: true,
+    disable_session_recording: false,
+    enable_recording_console_log: true,
+    capture_performance: true,
+    session_recording: {
+      maskAllInputs: true,
+      strictMinimumDuration: false,
+    },
   });
+  posthog.startSessionRecording();
   initialized = true;
 
   return posthog;
