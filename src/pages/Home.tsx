@@ -1,6 +1,7 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
+import { usePostHog } from '@posthog/react';
 import { motion } from 'motion/react';
 import { ArrowRight, Download, FileText, Globe2, Clock3, MapPin } from 'lucide-react';
 import Seo from '@/components/atoms/Seo';
@@ -25,6 +26,7 @@ const availabilityKeys = [
 
 const Home: React.FC = () => {
   const { t } = useTranslation();
+  const posthog = usePostHog();
   const resumePdf = useResumePdf();
   const [photoReady, setPhotoReady] = React.useState(false);
 
@@ -104,6 +106,9 @@ const Home: React.FC = () => {
             target="_blank"
             rel="noopener noreferrer"
             className="btn-secondary"
+            onClick={() =>
+              posthog?.capture('resume_downloaded', { lang: resumePdf.lang, surface: 'home' })
+            }
           >
             <Download className="h-5 w-5" />
             {t('home.download_cv')}

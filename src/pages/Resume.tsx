@@ -13,6 +13,7 @@ import {
   TrendingUp,
   Calendar,
 } from 'lucide-react';
+import { usePostHog } from '@posthog/react';
 import Seo from '@/components/atoms/Seo';
 import { fadeUp, viewport } from '@/motion';
 import { useResumePdf } from '@/hooks/useResumePdf';
@@ -71,6 +72,7 @@ const SectionTitle: React.FC<{ icon: React.ElementType; children: React.ReactNod
 
 const Resume: React.FC = () => {
   const { t } = useTranslation();
+  const posthog = usePostHog();
   const resumePdf = useResumePdf();
 
   const experience = t('resume.experience.items', { returnObjects: true }) as unknown as ExperienceItem[];
@@ -97,6 +99,9 @@ const Resume: React.FC = () => {
           target="_blank"
           rel="noopener noreferrer"
           className="btn-primary shrink-0"
+          onClick={() =>
+            posthog?.capture('resume_downloaded', { lang: resumePdf.lang, surface: 'resume' })
+          }
         >
           <Download className="h-4 w-4" />
           {t('resume.download')}

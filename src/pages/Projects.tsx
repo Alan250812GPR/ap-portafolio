@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
+import { usePostHog } from '@posthog/react';
 import { motion } from 'motion/react';
 import { ArrowUpRight } from 'lucide-react';
 import Seo from '@/components/atoms/Seo';
@@ -38,7 +39,15 @@ const ProjectImage: React.FC<{ src: string; title: string }> = ({ src, title }) 
 
 const Projects: React.FC = () => {
   const { t } = useTranslation();
+  const posthog = usePostHog();
   const sorted = [...projectsMeta].sort((a, b) => a.order - b.order);
+
+  const trackProject = (projectId: string, hasCaseStudy: boolean) => {
+    posthog?.capture('project_opened', {
+      project_id: projectId,
+      has_case_study: hasCaseStudy,
+    });
+  };
 
   return (
     <div className="container mx-auto min-w-0">
@@ -86,7 +95,11 @@ const Projects: React.FC = () => {
                 whileTap={{ scale: 0.985 }}
                 transition={{ duration: 0.18, ease: 'easeOut' }}
               >
-                <Link to={`/projects/${slug}`} className={className}>
+                <Link
+                  to={`/projects/${slug}`}
+                  className={className}
+                  onClick={() => trackProject(id, true)}
+                >
                   {CardInner}
                 </Link>
               </motion.div>
@@ -104,6 +117,7 @@ const Projects: React.FC = () => {
               whileTap={{ scale: 0.985 }}
               transition={{ duration: 0.18, ease: 'easeOut' }}
               className={className}
+              onClick={() => trackProject(id, false)}
             >
               {CardInner}
             </motion.a>
