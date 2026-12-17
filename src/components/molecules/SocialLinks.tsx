@@ -1,7 +1,7 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
-import { Github, Linkedin, Mail, MessageCircle } from 'lucide-react';
-import { CONTACT_EMAIL, GITHUB_URL, LINKEDIN_URL, WHATSAPP_URL } from '@/config/site';
+import { Github, Linkedin, Mail } from 'lucide-react';
+import { CONTACT_EMAIL, GITHUB_URL, LINKEDIN_URL } from '@/config/site';
 
 const socialLinks = [
   {
@@ -18,11 +18,6 @@ const socialLinks = [
     href: `mailto:${CONTACT_EMAIL}`,
     icon: Mail,
     label: 'socials.email',
-  },
-  {
-    href: WHATSAPP_URL,
-    icon: MessageCircle,
-    label: 'socials.whatsapp',
   },
 ] as const;
 

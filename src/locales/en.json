@@ -16,7 +16,6 @@
     "title": "Software Architect & Full-Stack Developer",
     "bio": "I design and ship .NET/Azure systems for product teams and agencies across Mexico, Canada, the UK and the US. Backend-first architect with 9+ years delivering APIs, microservices and clean architecture for international remote teams — keen on solid, maintainable delivery.",
     "view_resume": "View my CV",
-    "download_cv": "Download CV (PDF)",
     "view_projects": "View projects",
     "chips": {
       "years": "9+ years",
@@ -237,7 +236,6 @@
   "resume": {
     "title": "CV",
     "description": "Software Architect & Full-Stack Developer with 9+ years delivering end-to-end solutions for teams in Mexico, Canada, the US and remote UK/EU-friendly engagements.",
-    "download": "Download CV (PDF)",
     "summary": {
       "title": "Profile",
       "text": "Software Architect and Full-Stack Developer with 9+ years in end-to-end solution design, delivery and technical leadership. Specialist in .NET/C#, TypeScript, APIs, microservices, Clean Architecture and Azure. Proven remote delivery with teams in Toronto and Phoenix, mentoring developers and shipping scalable systems for international markets. Certified TOGAF and Azure Solutions Architect Expert. Professional written English for architecture reviews and stakeholder communication (CEFR B2+)."
@@ -444,7 +442,6 @@
   "socials": {
     "linkedin": "Go to LinkedIn profile",
     "github": "Go to GitHub profile",
-    "whatsapp": "Send message via WhatsApp",
     "email": "Send email"
   },
   "cta": {

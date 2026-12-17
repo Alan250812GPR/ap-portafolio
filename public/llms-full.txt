@@ -46,7 +46,6 @@ OAuth, SAML, LDAP, Kerberos, DevSecOps, Application Security, GDPR-aware deliver
 - Email: alan.2500gpr@gmail.com
 - LinkedIn: https://www.linkedin.com/in/alan-g-parra-robledo-617a4a138/
 - GitHub: https://github.com/Alan250812GPR
-- WhatsApp: https://wa.me/+523861217815
 - Calendar: https://calendar.app.google/awNMSrCgsbb9oqMe7
 
 ## Site

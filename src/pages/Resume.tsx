@@ -2,7 +2,6 @@ import React from 'react';
 import { useTranslation } from 'react-i18next';
 import { motion } from 'motion/react';
 import {
-  Download,
   Briefcase,
   Award,
   GraduationCap,
@@ -13,10 +12,8 @@ import {
   TrendingUp,
   Calendar,
 } from 'lucide-react';
-import { usePostHog } from '@posthog/react';
 import Seo from '@/components/atoms/Seo';
 import { fadeUp, viewport } from '@/motion';
-import { useResumePdf } from '@/hooks/useResumePdf';
 
 type ExperienceItem = {
   role: string;
@@ -72,8 +69,6 @@ const SectionTitle: React.FC<{ icon: React.ElementType; children: React.ReactNod
 
 const Resume: React.FC = () => {
   const { t } = useTranslation();
-  const posthog = usePostHog();
-  const resumePdf = useResumePdf();
 
   const experience = t('resume.experience.items', { returnObjects: true }) as unknown as ExperienceItem[];
   const projects = t('resume.projects.items', { returnObjects: true }) as unknown as ProjectItem[];
@@ -88,24 +83,9 @@ const Resume: React.FC = () => {
   return (
     <div className="container mx-auto min-w-0 max-w-4xl">
       <Seo title={t('seo.resume.title')} description={t('seo.resume.description')} path="/resume" />
-      <div className="flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-end sm:justify-between">
-        <div className="min-w-0">
-          <h1 className="text-3xl font-bold tracking-tight text-dark-text-primary sm:text-4xl">{t('resume.title')}</h1>
-          <p className="mt-4 text-lg text-dark-text-secondary">{t('resume.description')}</p>
-        </div>
-        <a
-          href={resumePdf.href}
-          download={resumePdf.filename}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="btn-primary shrink-0"
-          onClick={() =>
-            posthog?.capture('resume_downloaded', { lang: resumePdf.lang, surface: 'resume' })
-          }
-        >
-          <Download className="h-4 w-4" />
-          {t('resume.download')}
-        </a>
+      <div className="min-w-0">
+        <h1 className="text-3xl font-bold tracking-tight text-dark-text-primary sm:text-4xl">{t('resume.title')}</h1>
+        <p className="mt-4 text-lg text-dark-text-secondary">{t('resume.description')}</p>
       </div>
 
       <nav aria-label={t('resume.title')} className="sticky top-16 z-10 -mx-4 mt-6 flex w-full min-w-0 gap-2 overflow-x-auto bg-dark-bg/95 px-4 py-3 backdrop-blur-sm md:top-0 md:mx-0 md:rounded-lg md:px-0">

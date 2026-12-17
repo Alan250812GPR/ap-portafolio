@@ -16,7 +16,6 @@
     "title": "Arquitecto de Software y Desarrollador Full-Stack",
     "bio": "Diseño y entrego sistemas .NET/Azure para equipos de producto y agencias en México, Canadá, Reino Unido y EE.UU. Arquitecto con foco en backend y más de 9 años construyendo APIs, microservicios y Clean Architecture para equipos internacionales remotos.",
     "view_resume": "Ver mi currículum",
-    "download_cv": "Descargar CV (PDF)",
     "view_projects": "Ver proyectos",
     "chips": {
       "years": "9+ años",
@@ -237,7 +236,6 @@
   "resume": {
     "title": "Currículum",
     "description": "Arquitecto de software y desarrollador full-stack con más de 9 años entregando soluciones integrales para equipos en México, Canadá, EE.UU. y encargos remotos en Reino Unido y la UE.",
-    "download": "Descargar CV (PDF)",
     "summary": {
       "title": "Perfil",
       "text": "Arquitecto de software y desarrollador full-stack con más de 9 años en diseño integral, entrega y liderazgo técnico. Especialista en .NET/C#, TypeScript, APIs, microservicios, Clean Architecture y Azure. Entrega remota comprobada con equipos en Toronto y Phoenix, mentoría y sistemas escalables para mercados internacionales. Certificado TOGAF y Azure Solutions Architect Expert. Inglés escrito profesional para revisiones de arquitectura y partes interesadas (MCER B2+)."
@@ -444,7 +442,6 @@
   "socials": {
     "linkedin": "Ir al perfil de LinkedIn",
     "github": "Ir al perfil de GitHub",
-    "whatsapp": "Enviar mensaje por WhatsApp",
     "email": "Enviar correo"
   },
   "cta": {

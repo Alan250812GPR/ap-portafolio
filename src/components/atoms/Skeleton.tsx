@@ -79,13 +79,10 @@ export const ProjectsSkeleton: React.FC = () => (
 export const ResumeSkeleton: React.FC = () => (
   <Status className="container mx-auto min-w-0 max-w-4xl">
     <div aria-hidden>
-      <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-        <div className="min-w-0 flex-1">
-          <div className={`h-10 w-48 max-w-full rounded-md ${bone}`} />
-          <div className={`mt-4 h-5 w-full rounded-md ${bone}`} />
-          <div className={`mt-3 h-5 w-4/5 rounded-md ${bone}`} />
-        </div>
-        <div className={`h-12 w-40 shrink-0 rounded-md ${bone}`} />
+      <div className="min-w-0">
+        <div className={`h-10 w-48 max-w-full rounded-md ${bone}`} />
+        <div className={`mt-4 h-5 w-full rounded-md ${bone}`} />
+        <div className={`mt-3 h-5 w-4/5 rounded-md ${bone}`} />
       </div>
       <div className="mt-6 flex gap-2 overflow-hidden">
         {Array.from({ length: 6 }, (_, index) => (

@@ -10,8 +10,6 @@ export const LINKEDIN_URL = 'https://www.linkedin.com/in/alan-g-parra-robledo-61
 
 export const GITHUB_URL = 'https://github.com/Alan250812GPR';
 
-export const WHATSAPP_URL = 'https://wa.me/+523861217815';
-
 /** Set a Loom (or similar) share URL to show the English system-walkthrough block on Home. */
 export const LOOM_URL = '';
 
