@@ -31,7 +31,7 @@
     },
     "english_proof": {
       "title": "Entrega profesional en inglés",
-      "text": "Escribo y presento decisiones técnicas en inglés para equipos internacionales (MCER B2+, inglés escrito profesional). Lee los estudios de caso o mira un recorrido corto del sistema.",
+      "text": "Escribo y presento decisiones técnicas en inglés para equipos internacionales (MCER B1+, inglés escrito profesional). Lee los estudios de caso o mira un recorrido corto del sistema.",
       "cta_cases": "Ver estudios de caso",
       "cta_video": "Ver recorrido del sistema",
       "video_pending": "El recorrido en vídeo estará disponible pronto; los estudios de caso ya están en inglés."
@@ -238,7 +238,7 @@
     "description": "Arquitecto de software y desarrollador full-stack con más de 9 años entregando soluciones integrales para equipos en México, Canadá, EE.UU. y encargos remotos en Reino Unido y la UE.",
     "summary": {
       "title": "Perfil",
-      "text": "Arquitecto de software y desarrollador full-stack con más de 9 años en diseño integral, entrega y liderazgo técnico. Especialista en .NET/C#, TypeScript, APIs, microservicios, Clean Architecture y Azure. Entrega remota comprobada con equipos en Toronto y Phoenix, mentoría y sistemas escalables para mercados internacionales. Certificado TOGAF y Azure Solutions Architect Expert. Inglés escrito profesional para revisiones de arquitectura y partes interesadas (MCER B2+)."
+      "text": "Arquitecto de software y desarrollador full-stack con más de 9 años en diseño integral, entrega y liderazgo técnico. Especialista en .NET/C#, TypeScript, APIs, microservicios, Clean Architecture y Azure. Entrega remota comprobada con equipos en Toronto y Phoenix, mentoría y sistemas escalables para mercados internacionales. Certificado TOGAF y Azure Solutions Architect Expert. Inglés escrito profesional para revisiones de arquitectura y partes interesadas (MCER B1+)."
     },
     "experience": {
       "title": "Experiencia",
@@ -431,7 +431,7 @@
     "languages": {
       "title": "Idiomas",
       "items": [
-        { "name": "Inglés", "level": "B2+ · Escrito profesional" },
+        { "name": "Inglés", "level": "B1+ · Escrito profesional" },
         { "name": "Español", "level": "Nativo" }
       ]
     }
