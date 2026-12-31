@@ -13,13 +13,14 @@
   },
   "home": {
     "greeting": "Hi, I'm Alan Parra",
-    "title": "Software Architect & Full-Stack Developer",
-    "bio": "I design and ship .NET/Azure systems for product teams and agencies across Mexico, Canada, the UK and the US. Backend-first architect with 9+ years delivering APIs, microservices and clean architecture for international remote teams — keen on solid, maintainable delivery.",
+    "title": "AI-First Software Architect & Full-Stack Developer",
+    "bio": "I design and ship .NET/Azure systems with an AI-first workflow: AI agents in daily development, n8n automations and LLMs integrated into live products. 9+ years delivering APIs, microservices and clean architecture for international remote teams across Mexico, Canada, the UK and the US.",
     "view_resume": "View my CV",
     "view_projects": "View projects",
     "chips": {
       "years": "9+ years",
       "stack": ".NET / Azure",
+      "ai": "AI-first · n8n / LLMs",
       "cert": "TOGAF",
       "remote": "Open to remote"
     },
@@ -35,6 +36,28 @@
       "cta_cases": "Read case studies",
       "cta_video": "Watch system walkthrough",
       "video_pending": "Video walkthrough coming shortly — the case studies are ready to go in English."
+    },
+    "ai_first": {
+      "title": "How I work with AI",
+      "description": "AI is not an add-on — it's my default way to design, build and operate software.",
+      "items": [
+        {
+          "title": "AI agents in daily development",
+          "text": "Agent-assisted development with OpenCode and Cursor: refactoring, code review and testing as part of the daily workflow."
+        },
+        {
+          "title": "n8n automation",
+          "text": "Workflow design and orchestration of business processes with n8n and AI to remove repetitive manual work."
+        },
+        {
+          "title": "LLMs in production",
+          "text": "Integrating models (Claude, GPT, Gemini) into real products — like Dafne, the AI assistant in the VOGUEX platform."
+        },
+        {
+          "title": "MCP & agent integration",
+          "text": "MCP servers and Ask AI bridges (Cursor/OpenCode) in my own products like MacClipboard, local-privacy first."
+        }
+      ]
     }
   },
   "testimonials": {
@@ -60,6 +83,8 @@
     "description": "The stack I use to design, build and operate production systems — plus tools I have shipped with when the project needs them.",
     "primary_title": "Primary delivery stack",
     "primary_description": "What I reach for first on architecture and full-stack engagements.",
+    "ai_title": "AI & automation",
+    "ai_description": "The AI tooling I use daily: agents, LLMs and automation orchestration.",
     "secondary_title": "Also used in production",
     "secondary_description": "Additional platforms and tools from client and product work.",
     "groups": {
@@ -69,8 +94,7 @@
       "ecommerce": "E-commerce",
       "data": "Databases",
       "infra": "Infrastructure",
-      "devops": "Observability and CI/CD",
-      "ai": "AI & automation"
+      "devops": "Observability and CI/CD"
     }
   },
   "projects": {
@@ -95,7 +119,7 @@
       },
       "voguex": {
         "title": "Voguex",
-        "desc": "Wedding marketplace web platform + evolving CRM"
+        "desc": "Wedding marketplace web platform + evolving CRM with Dafne AI assistant"
       },
       "asturiano": {
         "title": "Tiendas El Asturiano",
@@ -235,10 +259,10 @@
   },
   "resume": {
     "title": "CV",
-    "description": "Software Architect & Full-Stack Developer with 9+ years delivering end-to-end solutions for teams in Mexico, Canada, the US and remote UK/EU-friendly engagements.",
+    "description": "AI-First Software Architect & Full-Stack Developer with 9+ years delivering end-to-end solutions for teams in Mexico, Canada, the US and remote UK/EU-friendly engagements.",
     "summary": {
       "title": "Profile",
-      "text": "Software Architect and Full-Stack Developer with 9+ years in end-to-end solution design, delivery and technical leadership. Specialist in .NET/C#, TypeScript, APIs, microservices, Clean Architecture and Azure. Proven remote delivery with teams in Toronto and Phoenix, mentoring developers and shipping scalable systems for international markets. Certified TOGAF and Azure Solutions Architect Expert. Professional written English for architecture reviews and stakeholder communication (CEFR B1+)."
+      "text": "AI-first Software Architect and Full-Stack Developer with 9+ years in end-to-end solution design, delivery and technical leadership. Specialist in .NET/C#, TypeScript, APIs, microservices, Clean Architecture and Azure — with an agent-assisted development workflow (OpenCode, Cursor), n8n automation and LLM integration (Claude, GPT, Gemini) in live products. Proven remote delivery with teams in Toronto and Phoenix, mentoring developers and shipping scalable systems for international markets. Certified TOGAF and Azure Solutions Architect Expert. Professional written English for architecture reviews and stakeholder communication (CEFR B1+)."
     },
     "experience": {
       "title": "Experience",
@@ -350,6 +374,10 @@
       "title": "Tools",
       "groups": [
         {
+          "group": "AI & automation",
+          "items": "OpenCode, Cursor, Claude, GPT, Gemini, n8n, MCP, Semantic Kernel, Hugging Face"
+        },
+        {
           "group": "Languages & Platforms",
           "items": "C#, .NET 8/9, PHP, JavaScript, TypeScript, SQL, Java, Kotlin, WinDev, Bash"
         },
@@ -391,7 +419,11 @@
         "Application Security",
         "Technical Mentoring",
         "Code Review",
-        "DevSecOps"
+        "DevSecOps",
+        "AI-Assisted Development (Agents)",
+        "AI Workflow Automation (n8n)",
+        "LLM Integration in Products",
+        "Model Context Protocol (MCP)"
       ],
       "soft_items": [
         "Technical Leadership",
@@ -446,7 +478,7 @@
   },
   "cta": {
     "title": "Let's work together",
-    "subtitle": "Hiring for a remote architecture or full-stack role — or need a product built on a solid .NET/Azure foundation? Pick the path that fits.",
+    "subtitle": "Hiring for a remote architecture or full-stack role — or need a product built on a solid .NET/Azure foundation with AI applied from day one? Pick the path that fits.",
     "hire_title": "Hire me",
     "hire_subtitle": "Roles & contracts · UK · Canada · Mexico · USA · EU",
     "hire_button": "Intro call / LinkedIn",
@@ -458,12 +490,12 @@
   },
   "seo": {
     "home": {
-      "title": "Software Architect & Full-Stack Developer",
-      "description": "Software Architect (.NET, Azure, TOGAF) with 9+ years shipping for Mexico, Canada, the UK and the US. Remote-ready · Clean Architecture · APIs & microservices."
+      "title": "AI-First Software Architect & Full-Stack Developer",
+      "description": "AI-first Software Architect (.NET, Azure, TOGAF): AI agents, n8n automation and LLMs in production. 9+ years shipping for Mexico, Canada, the UK and the US."
     },
     "experience": {
       "title": "Technologies & Experience",
-      "description": "Primary delivery stack: .NET, C#, Azure, React, TypeScript, SQL, Docker and CI/CD — plus production experience across PHP, mobile and e-commerce."
+      "description": "Primary delivery stack: .NET, C#, Azure, React, TypeScript, SQL, Docker and CI/CD — plus AI & automation: agents, LLMs, n8n and MCP."
     },
     "projects": {
       "title": "Featured Projects",
@@ -471,7 +503,7 @@
     },
     "resume": {
       "title": "CV",
-      "description": "Alan Parra — Software Architect, TOGAF & Azure Solutions Architect Expert. Remote experience with Toronto and Phoenix teams. CV in English and Spanish."
+      "description": "Alan Parra — AI-first Software Architect, TOGAF & Azure Solutions Architect Expert. Remote experience with Toronto and Phoenix teams. CV in English and Spanish."
     },
     "caseStudy": {
       "titleSuffix": "Case study"

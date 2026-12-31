@@ -6,12 +6,14 @@ import { ArrowRight, FileText, Globe2, Clock3, MapPin } from 'lucide-react';
 import Seo from '@/components/atoms/Seo';
 import Testimonials from '@/components/molecules/Testimonials';
 import EnglishProof from '@/components/molecules/EnglishProof';
+import AiFirst from '@/components/molecules/AiFirst';
 import { fadeUp, stagger } from '@/motion';
-import AlanParraProfile from '../assets/AlanParraProfile.jpg';
+import AlanParraProfile from '../assets/AlanParraProfileV2.jpeg';
 
 const chips = [
   'home.chips.years',
   'home.chips.stack',
+  'home.chips.ai',
   'home.chips.cert',
   'home.chips.remote',
 ] as const;
@@ -107,6 +109,10 @@ const Home: React.FC = () => {
           </Link>
         </motion.div>
       </motion.div>
+
+      <div className="mt-16 w-full max-w-4xl text-left">
+        <AiFirst />
+      </div>
 
       <div className="mt-16 w-full max-w-4xl text-left">
         <EnglishProof />

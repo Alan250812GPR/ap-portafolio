@@ -13,13 +13,14 @@
   },
   "home": {
     "greeting": "Hola, soy Alan Parra",
-    "title": "Arquitecto de Software y Desarrollador Full-Stack",
-    "bio": "Diseño y entrego sistemas .NET/Azure para equipos de producto y agencias en México, Canadá, Reino Unido y EE.UU. Arquitecto con foco en backend y más de 9 años construyendo APIs, microservicios y Clean Architecture para equipos internacionales remotos.",
+    "title": "Arquitecto de Software AI-First y Desarrollador Full-Stack",
+    "bio": "Diseño y entrego sistemas .NET/Azure con un flujo de trabajo AI-first: agentes de IA en el desarrollo diario, automatizaciones con n8n y LLMs integrados en productos en producción. Más de 9 años construyendo APIs, microservicios y Clean Architecture para equipos remotos en México, Canadá, Reino Unido y EE.UU.",
     "view_resume": "Ver mi currículum",
     "view_projects": "Ver proyectos",
     "chips": {
       "years": "9+ años",
       "stack": ".NET / Azure",
+      "ai": "AI-first · n8n / LLMs",
       "cert": "TOGAF",
       "remote": "Abierto a remoto"
     },
@@ -35,6 +36,28 @@
       "cta_cases": "Ver estudios de caso",
       "cta_video": "Ver recorrido del sistema",
       "video_pending": "El recorrido en vídeo estará disponible pronto; los estudios de caso ya están en inglés."
+    },
+    "ai_first": {
+      "title": "Cómo trabajo con IA",
+      "description": "La IA no es un extra: es mi forma por defecto de diseñar, construir y operar software.",
+      "items": [
+        {
+          "title": "Agentes de IA en el día a día",
+          "text": "Desarrollo asistido con OpenCode y Cursor: refactor, revisión de código y pruebas con agentes como parte del flujo diario."
+        },
+        {
+          "title": "Automatización con n8n",
+          "text": "Diseño de flujos y orquestación de procesos de negocio con n8n e IA para eliminar trabajo manual repetitivo."
+        },
+        {
+          "title": "LLMs en producción",
+          "text": "Integración de modelos (Claude, GPT, Gemini) en productos reales, como Dafne, el asistente de IA de la plataforma VOGUEX."
+        },
+        {
+          "title": "MCP e integración de agentes",
+          "text": "Servidores MCP y puentes Ask AI (Cursor/OpenCode) en productos propios como MacClipboard, con privacidad local primero."
+        }
+      ]
     }
   },
   "testimonials": {
@@ -60,6 +83,8 @@
     "description": "El conjunto de tecnologías con el que diseño, construyo y opero sistemas en producción, además de herramientas que he usado cuando el proyecto lo requiere.",
     "primary_title": "Stack principal de entrega",
     "primary_description": "Lo que priorizo en encargos de arquitectura y full-stack.",
+    "ai_title": "IA y automatización",
+    "ai_description": "Las herramientas de IA que uso a diario: agentes, LLMs y orquestación de automatizaciones.",
     "secondary_title": "También usado en producción",
     "secondary_description": "Plataformas y herramientas adicionales de trabajo con clientes y productos.",
     "groups": {
@@ -69,8 +94,7 @@
       "ecommerce": "Comercio electrónico",
       "data": "Bases de datos",
       "infra": "Infraestructura",
-      "devops": "Observabilidad y CI/CD",
-      "ai": "IA y automatización"
+      "devops": "Observabilidad y CI/CD"
     }
   },
   "projects": {
@@ -95,7 +119,7 @@
       },
       "voguex": {
         "title": "Voguex",
-        "desc": "Marketplace web de bodas y CRM en evolución"
+        "desc": "Marketplace web de bodas y CRM en evolución con asistente de IA (Dafne)"
       },
       "asturiano": {
         "title": "Tiendas El Asturiano",
@@ -235,10 +259,10 @@
   },
   "resume": {
     "title": "Currículum",
-    "description": "Arquitecto de software y desarrollador full-stack con más de 9 años entregando soluciones integrales para equipos en México, Canadá, EE.UU. y encargos remotos en Reino Unido y la UE.",
+    "description": "Arquitecto de Software AI-First y desarrollador full-stack con más de 9 años entregando soluciones integrales para equipos en México, Canadá, EE.UU. y encargos remotos en Reino Unido y la UE.",
     "summary": {
       "title": "Perfil",
-      "text": "Arquitecto de software y desarrollador full-stack con más de 9 años en diseño integral, entrega y liderazgo técnico. Especialista en .NET/C#, TypeScript, APIs, microservicios, Clean Architecture y Azure. Entrega remota comprobada con equipos en Toronto y Phoenix, mentoría y sistemas escalables para mercados internacionales. Certificado TOGAF y Azure Solutions Architect Expert. Inglés escrito profesional para revisiones de arquitectura y partes interesadas (MCER B1+)."
+      "text": "Arquitecto de software AI-first y desarrollador full-stack con más de 9 años en diseño integral, entrega y liderazgo técnico. Especialista en .NET/C#, TypeScript, APIs, microservicios, Clean Architecture y Azure, con un flujo de desarrollo asistido por agentes de IA (OpenCode, Cursor), automatización con n8n e integración de LLMs (Claude, GPT, Gemini) en productos en producción. Entrega remota comprobada con equipos en Toronto y Phoenix, mentoría y sistemas escalables para mercados internacionales. Certificado TOGAF y Azure Solutions Architect Expert. Inglés escrito profesional para revisiones de arquitectura y partes interesadas (MCER B1+)."
     },
     "experience": {
       "title": "Experiencia",
@@ -350,6 +374,10 @@
       "title": "Herramientas",
       "groups": [
         {
+          "group": "IA y automatización",
+          "items": "OpenCode, Cursor, Claude, GPT, Gemini, n8n, MCP, Semantic Kernel, Hugging Face"
+        },
+        {
           "group": "Lenguajes y plataformas",
           "items": "C#, .NET 8/9, PHP, JavaScript, TypeScript, SQL, Java, Kotlin, WinDev, Bash"
         },
@@ -391,7 +419,11 @@
         "Seguridad de aplicaciones",
         "Mentoría técnica",
         "Revisión de código",
-        "DevSecOps"
+        "DevSecOps",
+        "Desarrollo asistido por IA (agentes)",
+        "Automatización de flujos con IA (n8n)",
+        "Integración de LLMs en productos",
+        "MCP (Model Context Protocol)"
       ],
       "soft_items": [
         "Liderazgo técnico",
@@ -446,7 +478,7 @@
   },
   "cta": {
     "title": "Trabajemos juntos",
-    "subtitle": "¿Contratas arquitectura o full-stack en remoto, o necesitas un producto con una base sólida en .NET/Azure? Elige el camino.",
+    "subtitle": "¿Contratas arquitectura o full-stack en remoto, o necesitas un producto con una base sólida en .NET/Azure e IA aplicada desde el día uno? Elige el camino.",
     "hire_title": "Contrátame",
     "hire_subtitle": "Roles y contratos · Reino Unido · Canadá · México · EE.UU. · UE",
     "hire_button": "Llamada introductoria / LinkedIn",
@@ -458,12 +490,12 @@
   },
   "seo": {
     "home": {
-      "title": "Arquitecto de software y desarrollador full-stack",
-      "description": "Arquitecto de software (.NET, Azure, TOGAF) con más de 9 años entregando para México, Canadá, Reino Unido y EE.UU. Remoto · Clean Architecture · APIs y microservicios."
+      "title": "Arquitecto de Software AI-First y Desarrollador Full-Stack",
+      "description": "Arquitecto de software AI-first (.NET, Azure, TOGAF): agentes de IA, automatización con n8n y LLMs en producción. Más de 9 años entregando para México, Canadá, Reino Unido y EE.UU."
     },
     "experience": {
       "title": "Tecnologías y experiencia",
-      "description": "Stack principal: .NET, C#, Azure, React, TypeScript, SQL, Docker y CI/CD, además de experiencia en PHP, móvil y comercio electrónico."
+      "description": "Stack principal: .NET, C#, Azure, React, TypeScript, SQL, Docker y CI/CD, más IA y automatización: agentes, LLMs, n8n y MCP."
     },
     "projects": {
       "title": "Proyectos destacados",
@@ -471,7 +503,7 @@
     },
     "resume": {
       "title": "Currículum",
-      "description": "Alan Parra — arquitecto de software, TOGAF y Azure Solutions Architect Expert. Experiencia remota con equipos en Toronto y Phoenix. CV en inglés y español."
+      "description": "Alan Parra — arquitecto de software AI-first, TOGAF y Azure Solutions Architect Expert. Experiencia remota con equipos en Toronto y Phoenix. CV en inglés y español."
     },
     "caseStudy": {
       "titleSuffix": "Estudio de caso"

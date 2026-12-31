@@ -19,6 +19,17 @@ const primaryStack: Tech[] = [
   { name: 'Git', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg' },
 ];
 
+const aiStack: Tech[] = [
+  { name: 'OpenCode', icon: 'https://cdn.simpleicons.org/opencode/FFFFFF' },
+  { name: 'Cursor', icon: 'https://cdn.simpleicons.org/cursor/FFFFFF' },
+  { name: 'Claude', icon: 'https://cdn.simpleicons.org/claude/D97757' },
+  { name: 'Gemini', icon: 'https://cdn.simpleicons.org/googlegemini/8E75B2' },
+  { name: 'n8n', icon: 'https://cdn.simpleicons.org/n8n/EA4335' },
+  { name: 'MCP', icon: 'https://cdn.simpleicons.org/modelcontextprotocol/FFFFFF' },
+  { name: 'Semantic Kernel', icon: 'https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png' },
+  { name: 'Hugging Face', icon: 'https://cdn.simpleicons.org/huggingface/FFD21E' },
+];
+
 const secondaryGroups: { id: string; items: Tech[] }[] = [
   {
     id: 'backend',
@@ -77,16 +88,6 @@ const secondaryGroups: { id: string; items: Tech[] }[] = [
       { name: 'Datadog', icon: 'https://cdn.simpleicons.org/datadog/632CA6' },
       { name: 'PostHog', icon: 'https://cdn.simpleicons.org/posthog/F54E00' },
       { name: 'TeamCity JetBrains', icon: 'https://cdn.simpleicons.org/teamcity/000000' },
-    ],
-  },
-  {
-    id: 'ai',
-    items: [
-      { name: 'n8n', icon: 'https://cdn.simpleicons.org/n8n/EA4335' },
-      { name: 'Hugging Face', icon: 'https://cdn.simpleicons.org/huggingface/FFD21E' },
-      { name: 'Semantic Kernel', icon: 'https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png' },
-      { name: 'Gemini', icon: 'https://cdn.simpleicons.org/googlegemini/8E75B2' },
-      { name: 'Claude', icon: 'https://cdn.simpleicons.org/anthropic/191919' },
     ],
   },
 ];
@@ -155,6 +156,22 @@ const Experience: React.FC = () => {
           {t('experience.primary_description')}
         </motion.p>
         <TechGrid items={primaryStack} />
+      </motion.section>
+
+      <motion.section
+        className="mt-12"
+        variants={stagger}
+        initial="hidden"
+        whileInView="show"
+        viewport={viewport}
+      >
+        <motion.h2 variants={fadeUp} className="text-xl font-semibold text-dark-text-primary">
+          {t('experience.ai_title')}
+        </motion.h2>
+        <motion.p variants={fadeUp} className="mt-2 max-w-3xl text-sm text-dark-text-secondary">
+          {t('experience.ai_description')}
+        </motion.p>
+        <TechGrid items={aiStack} />
       </motion.section>
 
       <details className="group mt-12 rounded-lg ring-1 ring-dark-border open:bg-dark-card/40">
